@@ -1,0 +1,358 @@
+[
+  {
+    "name": "Bookstore order",
+    "items": [
+      {
+        "id": "BOOK",
+        "name": "BOOK",
+        "dimensions": {
+          "length": 9.5,
+          "width": 7.5,
+          "height": 1.5
+        },
+        "weight": 1.8,
+        "quantity": 3
+      },
+      {
+        "id": "PBK",
+        "name": "PBK",
+        "dimensions": {
+          "length": 8,
+          "width": 5.2,
+          "height": 1
+        },
+        "weight": 0.6,
+        "quantity": 2
+      }
+    ]
+  },
+  {
+    "name": "Apparel multi-item",
+    "items": [
+      {
+        "id": "TEE",
+        "name": "TEE",
+        "dimensions": {
+          "length": 10,
+          "width": 8,
+          "height": 1.2
+        },
+        "weight": 0.4,
+        "quantity": 3
+      },
+      {
+        "id": "HOOD",
+        "name": "HOOD",
+        "dimensions": {
+          "length": 12,
+          "width": 10,
+          "height": 2.5
+        },
+        "weight": 1.3,
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "name": "Footwear",
+    "items": [
+      {
+        "id": "SHOE",
+        "name": "SHOE",
+        "dimensions": {
+          "length": 13,
+          "width": 7.5,
+          "height": 5
+        },
+        "weight": 2.4,
+        "quantity": 2
+      }
+    ]
+  },
+  {
+    "name": "Drinkware gift set",
+    "items": [
+      {
+        "id": "MUG",
+        "name": "MUG",
+        "dimensions": {
+          "length": 4.5,
+          "width": 3.5,
+          "height": 4.5
+        },
+        "weight": 1.1,
+        "quantity": 4
+      }
+    ]
+  },
+  {
+    "name": "Electronics accessories",
+    "items": [
+      {
+        "id": "CASE",
+        "name": "CASE",
+        "dimensions": {
+          "length": 6.5,
+          "width": 3.5,
+          "height": 0.8
+        },
+        "weight": 0.2,
+        "quantity": 2
+      },
+      {
+        "id": "HP",
+        "name": "HP",
+        "dimensions": {
+          "length": 8,
+          "width": 7,
+          "height": 3.5
+        },
+        "weight": 0.9,
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "name": "Supplements subscription",
+    "items": [
+      {
+        "id": "SUP",
+        "name": "SUP",
+        "dimensions": {
+          "length": 3.5,
+          "width": 3.5,
+          "height": 5.5
+        },
+        "weight": 0.8,
+        "quantity": 4
+      },
+      {
+        "id": "BOT",
+        "name": "BOT",
+        "dimensions": {
+          "length": 3,
+          "width": 3,
+          "height": 9
+        },
+        "weight": 1.7,
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "name": "Home goods",
+    "items": [
+      {
+        "id": "CDL",
+        "name": "CDL",
+        "dimensions": {
+          "length": 3.5,
+          "width": 3.5,
+          "height": 4
+        },
+        "weight": 1,
+        "quantity": 3
+      },
+      {
+        "id": "MUG2",
+        "name": "MUG2",
+        "dimensions": {
+          "length": 4.5,
+          "width": 3.5,
+          "height": 4.5
+        },
+        "weight": 1.1,
+        "quantity": 2
+      }
+    ]
+  },
+  {
+    "name": "Mixed cart (large)",
+    "items": [
+      {
+        "id": "BOOK2",
+        "name": "BOOK2",
+        "dimensions": {
+          "length": 9.5,
+          "width": 7.5,
+          "height": 1.5
+        },
+        "weight": 1.8,
+        "quantity": 2
+      },
+      {
+        "id": "TEE2",
+        "name": "TEE2",
+        "dimensions": {
+          "length": 10,
+          "width": 8,
+          "height": 1.2
+        },
+        "weight": 0.4,
+        "quantity": 2
+      },
+      {
+        "id": "NB",
+        "name": "NB",
+        "dimensions": {
+          "length": 8.5,
+          "width": 6,
+          "height": 0.8
+        },
+        "weight": 0.5,
+        "quantity": 2
+      },
+      {
+        "id": "CASE2",
+        "name": "CASE2",
+        "dimensions": {
+          "length": 6.5,
+          "width": 3.5,
+          "height": 0.8
+        },
+        "weight": 0.2,
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "name": "Stationery",
+    "items": [
+      {
+        "id": "NB2",
+        "name": "NB2",
+        "dimensions": {
+          "length": 8.5,
+          "width": 6,
+          "height": 0.8
+        },
+        "weight": 0.5,
+        "quantity": 5
+      }
+    ]
+  },
+  {
+    "name": "Toy bundle",
+    "items": [
+      {
+        "id": "TOY",
+        "name": "TOY",
+        "dimensions": {
+          "length": 9,
+          "width": 6,
+          "height": 4
+        },
+        "weight": 0.7,
+        "quantity": 3
+      }
+    ]
+  },
+  {
+    "name": "Beauty box",
+    "items": [
+      {
+        "id": "COS",
+        "name": "COS",
+        "dimensions": {
+          "length": 4,
+          "width": 2,
+          "height": 5
+        },
+        "weight": 0.4,
+        "quantity": 6
+      }
+    ]
+  },
+  {
+    "name": "Single paperback",
+    "items": [
+      {
+        "id": "PBK2",
+        "name": "PBK2",
+        "dimensions": {
+          "length": 8,
+          "width": 5.2,
+          "height": 1
+        },
+        "weight": 0.6,
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "name": "Apparel + accessories",
+    "items": [
+      {
+        "id": "HOOD2",
+        "name": "HOOD2",
+        "dimensions": {
+          "length": 12,
+          "width": 10,
+          "height": 2.5
+        },
+        "weight": 1.3,
+        "quantity": 2
+      },
+      {
+        "id": "CASE3",
+        "name": "CASE3",
+        "dimensions": {
+          "length": 6.5,
+          "width": 3.5,
+          "height": 0.8
+        },
+        "weight": 0.2,
+        "quantity": 2
+      },
+      {
+        "id": "TEE3",
+        "name": "TEE3",
+        "dimensions": {
+          "length": 10,
+          "width": 8,
+          "height": 1.2
+        },
+        "weight": 0.4,
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "name": "Wellness starter",
+    "items": [
+      {
+        "id": "BOT2",
+        "name": "BOT2",
+        "dimensions": {
+          "length": 3,
+          "width": 3,
+          "height": 9
+        },
+        "weight": 1.7,
+        "quantity": 2
+      },
+      {
+        "id": "SUP2",
+        "name": "SUP2",
+        "dimensions": {
+          "length": 3.5,
+          "width": 3.5,
+          "height": 5.5
+        },
+        "weight": 0.8,
+        "quantity": 2
+      },
+      {
+        "id": "CDL2",
+        "name": "CDL2",
+        "dimensions": {
+          "length": 3.5,
+          "width": 3.5,
+          "height": 4
+        },
+        "weight": 1,
+        "quantity": 1
+      }
+    ]
+  }
+]

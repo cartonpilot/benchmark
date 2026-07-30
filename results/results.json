@@ -1,0 +1,245 @@
+{
+  "generatedAt": "2026-07-30T01:16:03.429Z",
+  "api": "https://cartonpilot.com/api/v1/shipping-optimize",
+  "baselineAlgorithm": "first-fit",
+  "candidateAlgorithm": "cartonpilot-ultra",
+  "zone": 5,
+  "dimDivisor": 139,
+  "scenarioCount": 14,
+  "boxCount": 7,
+  "baselineParcels": 25,
+  "optimizedParcels": 14,
+  "parcelReductionPct": 44,
+  "boxCost": {
+    "baseline": 13.36,
+    "optimized": 12.26
+  },
+  "carrier": {
+    "baseline": {
+      "fedex": 426.65,
+      "ups": 429.69
+    },
+    "optimized": {
+      "fedex": 269.18,
+      "ups": 270.62
+    },
+    "savedPctFedex": 36.9,
+    "savedPctUps": 37
+  },
+  "sources": {
+    "fedex": "FedEx Standard List Rates, effective Jan 5, 2026",
+    "ups": "UPS Ground Daily Rates, UPS Rate and Service Guide, effective Dec 27, 2025"
+  },
+  "rows": [
+    {
+      "scenario": "Bookstore order",
+      "baseline": {
+        "parcels": 2,
+        "boxCost": 0.95,
+        "fedex": 34.260000000000005,
+        "ups": 34.53
+      },
+      "candidate": {
+        "parcels": 1,
+        "boxCost": 0.94,
+        "fedex": 19.19,
+        "ups": 19.26
+      }
+    },
+    {
+      "scenario": "Apparel multi-item",
+      "baseline": {
+        "parcels": 1,
+        "boxCost": 0.94,
+        "fedex": 19.19,
+        "ups": 19.26
+      },
+      "candidate": {
+        "parcels": 1,
+        "boxCost": 0.94,
+        "fedex": 19.19,
+        "ups": 19.26
+      }
+    },
+    {
+      "scenario": "Footwear",
+      "baseline": {
+        "parcels": 1,
+        "boxCost": 1.96,
+        "fedex": 28.28,
+        "ups": 28.43
+      },
+      "candidate": {
+        "parcels": 1,
+        "boxCost": 1.96,
+        "fedex": 28.28,
+        "ups": 28.43
+      }
+    },
+    {
+      "scenario": "Drinkware gift set",
+      "baseline": {
+        "parcels": 1,
+        "boxCost": 0.61,
+        "fedex": 18.53,
+        "ups": 18.65
+      },
+      "candidate": {
+        "parcels": 1,
+        "boxCost": 0.61,
+        "fedex": 18.53,
+        "ups": 18.65
+      }
+    },
+    {
+      "scenario": "Electronics accessories",
+      "baseline": {
+        "parcels": 1,
+        "boxCost": 0.61,
+        "fedex": 17.73,
+        "ups": 17.89
+      },
+      "candidate": {
+        "parcels": 1,
+        "boxCost": 0.61,
+        "fedex": 17.73,
+        "ups": 17.89
+      }
+    },
+    {
+      "scenario": "Supplements subscription",
+      "baseline": {
+        "parcels": 2,
+        "boxCost": 0.95,
+        "fedex": 33.39,
+        "ups": 33.68
+      },
+      "candidate": {
+        "parcels": 1,
+        "boxCost": 0.94,
+        "fedex": 19.19,
+        "ups": 19.26
+      }
+    },
+    {
+      "scenario": "Home goods",
+      "baseline": {
+        "parcels": 2,
+        "boxCost": 1.22,
+        "fedex": 36.260000000000005,
+        "ups": 36.54
+      },
+      "candidate": {
+        "parcels": 1,
+        "boxCost": 0.94,
+        "fedex": 19.19,
+        "ups": 19.26
+      }
+    },
+    {
+      "scenario": "Mixed cart (large)",
+      "baseline": {
+        "parcels": 2,
+        "boxCost": 0.95,
+        "fedex": 34.19,
+        "ups": 34.44
+      },
+      "candidate": {
+        "parcels": 1,
+        "boxCost": 0.94,
+        "fedex": 19.19,
+        "ups": 19.26
+      }
+    },
+    {
+      "scenario": "Stationery",
+      "baseline": {
+        "parcels": 2,
+        "boxCost": 0.68,
+        "fedex": 31.32,
+        "ups": 31.58
+      },
+      "candidate": {
+        "parcels": 1,
+        "boxCost": 0.61,
+        "fedex": 17.73,
+        "ups": 17.89
+      }
+    },
+    {
+      "scenario": "Toy bundle",
+      "baseline": {
+        "parcels": 1,
+        "boxCost": 0.94,
+        "fedex": 19.19,
+        "ups": 19.26
+      },
+      "candidate": {
+        "parcels": 1,
+        "boxCost": 0.94,
+        "fedex": 19.19,
+        "ups": 19.26
+      }
+    },
+    {
+      "scenario": "Beauty box",
+      "baseline": {
+        "parcels": 6,
+        "boxCost": 1.32,
+        "fedex": 84,
+        "ups": 84.6
+      },
+      "candidate": {
+        "parcels": 1,
+        "boxCost": 0.61,
+        "fedex": 17.73,
+        "ups": 17.89
+      }
+    },
+    {
+      "scenario": "Single paperback",
+      "baseline": {
+        "parcels": 1,
+        "boxCost": 0.34,
+        "fedex": 15.66,
+        "ups": 15.79
+      },
+      "candidate": {
+        "parcels": 1,
+        "boxCost": 0.34,
+        "fedex": 15.66,
+        "ups": 15.79
+      }
+    },
+    {
+      "scenario": "Apparel + accessories",
+      "baseline": {
+        "parcels": 1,
+        "boxCost": 0.94,
+        "fedex": 19.19,
+        "ups": 19.26
+      },
+      "candidate": {
+        "parcels": 1,
+        "boxCost": 0.94,
+        "fedex": 19.19,
+        "ups": 19.26
+      }
+    },
+    {
+      "scenario": "Wellness starter",
+      "baseline": {
+        "parcels": 2,
+        "boxCost": 0.95,
+        "fedex": 35.46,
+        "ups": 35.78
+      },
+      "candidate": {
+        "parcels": 1,
+        "boxCost": 0.94,
+        "fedex": 19.19,
+        "ups": 19.26
+      }
+    }
+  ]
+}

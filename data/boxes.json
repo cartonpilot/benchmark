@@ -1,0 +1,79 @@
+[
+  {
+    "id": "mailer-sm",
+    "name": "Small Mailer",
+    "dimensions": {
+      "length": 6,
+      "width": 4,
+      "height": 2
+    },
+    "weightCapacity": 5,
+    "cost": 0.22
+  },
+  {
+    "id": "mailer-md",
+    "name": "Medium Mailer",
+    "dimensions": {
+      "length": 9,
+      "width": 6,
+      "height": 3
+    },
+    "weightCapacity": 10,
+    "cost": 0.34
+  },
+  {
+    "id": "box-sm",
+    "name": "Small Box",
+    "dimensions": {
+      "length": 10,
+      "width": 8,
+      "height": 6
+    },
+    "weightCapacity": 20,
+    "cost": 0.61
+  },
+  {
+    "id": "box-md",
+    "name": "Medium Box",
+    "dimensions": {
+      "length": 12,
+      "width": 10,
+      "height": 8
+    },
+    "weightCapacity": 35,
+    "cost": 0.94
+  },
+  {
+    "id": "box-cube",
+    "name": "Cube Box",
+    "dimensions": {
+      "length": 12,
+      "width": 12,
+      "height": 12
+    },
+    "weightCapacity": 45,
+    "cost": 1.27
+  },
+  {
+    "id": "box-lg",
+    "name": "Large Box",
+    "dimensions": {
+      "length": 18,
+      "width": 14,
+      "height": 12
+    },
+    "weightCapacity": 60,
+    "cost": 1.96
+  },
+  {
+    "id": "box-xl",
+    "name": "Extra Large Box",
+    "dimensions": {
+      "length": 24,
+      "width": 18,
+      "height": 16
+    },
+    "weightCapacity": 80,
+    "cost": 3.42
+  }
+]
